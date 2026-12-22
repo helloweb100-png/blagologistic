@@ -27,7 +27,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--teal-glow);outline-offset:3px;border-radius:6px}
 .mono{font-family:var(--f-m);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
 .wrap{width:var(--wrap);margin-inline:auto}
-.iso{width:38px;height:38px;flex:none}
+.iso{width:48px;height:48px;flex:none}
 
 /* ---------- tipografía ---------- */
 .h1{font-family:var(--f-d);font-weight:800;font-size:clamp(2.7rem,9.5vw,7rem);line-height:.95;letter-spacing:-.03em;color:#fff}
@@ -69,7 +69,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cargador__p--l{left:0}.cargador__p--r{right:0}
 .cargador__c{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:1.1rem;color:var(--on-dark);width:min(320px,86vw);transition:opacity .3s}
 .cargador__iso{position:relative;width:120px;height:120px;display:grid;place-items:center}
-.cargador__iso .iso{width:56px;height:56px}
+.cargador__iso .iso{width:72px;height:72px}
 .cargador__aro{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
 .aro-bg{fill:none;stroke:rgba(159,178,196,.2);stroke-width:3}
 .aro-fg{fill:none;stroke:var(--orange);stroke-width:3;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100}
@@ -375,6 +375,8 @@ details[open] summary i{transform:rotate(45deg)}
 .ft__nav a:hover,.ft__wa:hover{color:var(--orange)}
 .ft__d{display:grid;gap:.4rem;color:var(--muted-dark)}
 .ft__wa{color:var(--wa)}
+.mail{text-transform:none;letter-spacing:.04em;overflow-wrap:anywhere;transition:color .25s}
+.mail:hover{color:var(--orange)}
 .totop{display:inline-flex;align-items:center;gap:.7rem;background:#fff;border:0;border-radius:999px;padding:.5rem 1.1rem .5rem .7rem;color:var(--navy);justify-self:start}
 .totop svg{width:36px;transition:transform .5s var(--ease)}
 .totop:hover svg{transform:translateY(-4px) rotate(-8deg)}
